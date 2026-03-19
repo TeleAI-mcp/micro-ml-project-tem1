@@ -1,2 +1,3 @@
-# micro-ml-project-tem1
-Automated issue comment bot repository
+# Micro Ml Project Tem1
+
+Automated issue comment bot repository.
